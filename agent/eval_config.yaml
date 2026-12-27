@@ -1,0 +1,9 @@
+# Per-task budgets for Stage 1 inference. The hidden set must finish within 12 hours
+# (setup included): the 2026-10-11 baseline (20 min / 60 calls) ran out of time and scored nothing.
+# On the dev set every solved task finished in <= 6.4 min (v7) / 3.4 min (v8) and <= 48 calls,
+# so 8 min / 30 calls costs ~nothing there while bounding the slow tail.
+evaluation:
+  timeout_seconds: 180
+  max_tool_calls: 30
+  max_time_minutes: 8
+  max_turns: 80

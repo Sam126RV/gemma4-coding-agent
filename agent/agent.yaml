@@ -1,0 +1,13 @@
+name: swe_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+# Graph tools and the code_analyzer sub-agent were never called in any dev run
+# (v5–v7), so they are dropped to keep the tool schema and context small.
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

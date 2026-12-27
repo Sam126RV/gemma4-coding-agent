@@ -1,0 +1,9 @@
+# The 4xL4 server has max_model_len=32768 shared by prompt + output. vLLM reserves
+# max_output_tokens up front, so 16384 (the sample value) capped the conversation at
+# ~16k tokens and killed sessions with ContextWindowExceededError. 8192 leaves ~24k.
+temperature: 0.0
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true

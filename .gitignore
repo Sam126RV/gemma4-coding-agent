@@ -1,0 +1,12 @@
+# Competition data and run outputs contain task content: never commit them
+data/
+runs/
+results/
+*.jsonl
+*.zip
+*.safetensors
+.env
+kaggle.json
+.venv/
+__pycache__/
+.pytest_cache/
